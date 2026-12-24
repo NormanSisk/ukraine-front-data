@@ -1,0 +1,45 @@
+name: Daily front line
+
+# Project Owl's backup is committed about 04:01 or 05:01 UTC. Two runs a day, at odd minutes because GitHub delays
+# jobs scheduled on the hour; the second catches a late backup. "Run workflow" on the Actions page runs it by hand.
+on:
+  schedule:
+    - cron: '37 5 * * *'
+    - cron: '37 11 * * *'
+  workflow_dispatch:
+    inputs:
+      accept:
+        description: 'Save even if a check asks for a person to look (read the failed run first)'
+        type: boolean
+        default: false
+  push:
+    paths:
+      - '*.py'
+      - '.github/workflows/update.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: front-line
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+      - name: Add the new days and check them
+        run: python3 -I -B -X utf8 update.py
+        env:
+          ACCEPT: ${{ inputs.accept }}
+      - name: Save
+        run: |
+          if [ -f message.txt ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ukraine-front.json
+            git commit -F message.txt
+            git push
+          fi
