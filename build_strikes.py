@@ -84,7 +84,7 @@ def main():
             bad.append((n, str(e), r))
             continue
         rows.append([(d - T0).days, round(la, 4), round(lo, 4), clean(r.get('object')), clean(r.get('region')), clean(r.get('details'))])
-    rows.sort(key=lambda x: x[0])
+    rows.sort()      # by date, then place and text: their page does not always list a day's records in the same order
     for b in bad:
         print('LOOK: record left out:', b[0], b[1], json.dumps(b[2], ensure_ascii=False)[:200])
     if len(bad) > 10 or len(rows) < 1000:
