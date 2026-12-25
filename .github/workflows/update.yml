@@ -43,3 +43,25 @@ jobs:
             git commit -F message.txt
             git push
           fi
+
+  # Strikes in Russia, from ArmyInform's map page. A job of its own, so that neither one can stop the other.
+  strikes:
+    needs: update
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Read the list of strikes and check it
+        run: python3 -I -B -X utf8 strikes_update.py
+      - name: Save
+        run: |
+          if [ -f strikes-message.txt ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ukraine-strikes.json
+            git commit -F strikes-message.txt
+            git push
+          fi
