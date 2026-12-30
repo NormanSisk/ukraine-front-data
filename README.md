@@ -10,6 +10,12 @@ The data is from the **Ukraine Control Map by Project Owl** ([@UAControlMap](htt
 [daily backups](https://github.com/owlmaps/UAControlMapBackups) and used with their permission. Only the front line and the control
 areas are kept. For any other use of the data, go to Project Owl and credit them.
 
+## The page's figures
+
+`ukraine-summary.json` holds the war page's figures, worked out from `ukraine-front.json` by `figures.py`: Russian-held area at
+each year end, the net change month by month, and the day each listed town changed hands. The page reads it when it is opened. The
+same credit applies: the figures are measured from Project Owl's map.
+
 ## Strikes in Russia
 
 `ukraine-strikes.json` lists the targets in Russia that Ukraine reports having struck since April 2022. It feeds the same map page.
