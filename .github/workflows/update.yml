@@ -15,6 +15,8 @@ on:
   push:
     paths:
       - '*.py'
+      - '*.js'
+      - 'towns.json'
       - '.github/workflows/update.yml'
 
 permissions:
@@ -41,6 +43,18 @@ jobs:
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add ukraine-front.json
             git commit -F message.txt
+            git push
+          fi
+      # The war page's table, chart and town list: it reads them from ukraine-summary.json.
+      - name: Work out the war page's figures
+        run: python3 -I -B -X utf8 figures.py
+      - name: Save the figures
+        run: |
+          if [ -f figures-message.txt ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add ukraine-summary.json
+            git commit -F figures-message.txt
             git push
           fi
 
