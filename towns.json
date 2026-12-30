@@ -1,0 +1,164 @@
+{
+ "Soledar": [
+  48.69567,
+  38.06718,
+  "town",
+  "Soledar, Soledar urban hromada, Bakhmut Raion, Donetsk Oblast, 84545-84548, Ukraine"
+ ],
+ "Bakhmut": [
+  48.58941,
+  38.0021,
+  "town",
+  "Bakhmut, Bakhmut urban hromada, Bakhmut Raion, Donetsk Oblast, 84500-84510, Ukraine"
+ ],
+ "Marinka": [
+  47.94012,
+  37.50223,
+  "town",
+  "Marinka, Marinka urban hromada, Pokrovskii Raion, Donetsk Oblast, 85600-85602, Ukraine"
+ ],
+ "Avdiivka": [
+  48.13388,
+  37.74667,
+  "town",
+  "Avdiivka, Avdiivka urban hromada, Pokrovskii Raion, Donetsk Oblast, 86060-86075, Ukraine"
+ ],
+ "Krasnohorivka": [
+  48.01068,
+  37.50449,
+  "town",
+  "Krasnohorivka, Marinka urban hromada, Pokrovskii Raion, Donetsk Oblast, 85630-85634, Ukraine"
+ ],
+ "Robotyne": [
+  47.44651,
+  35.83478,
+  "village",
+  "Robotyne, Tokmatska urban hromada, Polohy Raion, Zaporizhia Oblast, 71720, Ukraine"
+ ],
+ "Krynky": [
+  46.74648,
+  33.11897,
+  "village",
+  "Krynky, Oleshky urban hromada, Kherson Raion, Kherson Oblast, 75110, Ukraine"
+ ],
+ "Vovchansk": [
+  50.29288,
+  36.937,
+  "town",
+  "Vovchansk, Вовчанська міська громада, Chuhuiv Raion, Kharkiv Oblast, 62500-62503, Ukraine"
+ ],
+ "Ocheretyne": [
+  48.24287,
+  37.61299,
+  "town",
+  "Ocheretyne, Ocheretyne settlement hromada, Pokrovskii Raion, Donetsk Oblast, 86020, Ukraine"
+ ],
+ "Chasiv Yar": [
+  48.58739,
+  37.83734,
+  "town",
+  "Chasiv Yar, Chasiv Yar urban hromada, Bakhmut Raion, Donetsk Oblast, 84551-84556, Ukraine"
+ ],
+ "Novohrodivka": [
+  48.19972,
+  37.33997,
+  "town",
+  "Novohrodivka, Novohrodivka urban hromada, Pokrovskii Raion, Donetsk Oblast, 85483, Ukraine"
+ ],
+ "Vuhledar": [
+  47.78099,
+  37.24608,
+  "town",
+  "Vuhledar, Vuhledar Urban Hromada, Volnovakha Raion, Donetsk Oblast, 85670, Ukraine"
+ ],
+ "Selydove": [
+  48.15015,
+  37.30189,
+  "town",
+  "Selydove, Selydove urban hromada, Pokrovskii Raion, Donetsk Oblast, 85400-85480, Ukraine"
+ ],
+ "Toretsk": [
+  48.39705,
+  37.85014,
+  "town",
+  "Toretsk, Toretsk urban hromada, Bakhmut Raion, Donetsk Oblast, 85200-85279, Ukraine"
+ ],
+ "Kurakhove": [
+  47.98352,
+  37.28264,
+  "town",
+  "Kurakhove, Kurakhove urban hromada, Pokrovskii Raion, Donetsk Oblast, 85612, Ukraine"
+ ],
+ "Velyka Novosilka": [
+  47.84368,
+  36.83965,
+  "town",
+  "Velyka Novosilka, Velyka Novosilka Settlement Hromada, Volnovakha Raion, Donetsk Oblast, 85500, Ukraine"
+ ],
+ "Siversk": [
+  48.86763,
+  38.09024,
+  "town",
+  "Siversk, Siversk urban hromada, Bakhmut Raion, Donetsk Oblast, 84522-84524, Ukraine"
+ ],
+ "Lyman": [
+  48.98013,
+  37.8168,
+  "town",
+  "Lyman, Lyman urban hromada, Kramatorsk Raion, Donetsk Oblast, 84400-84409, Ukraine"
+ ],
+ "Kupiansk": [
+  49.7133,
+  37.6142,
+  "town",
+  "Kupiansk, Куп'янська міська громада, Kupiansk Raion, Kharkiv Oblast, Ukraine"
+ ],
+ "Pokrovsk": [
+  48.27711,
+  37.17725,
+  "town",
+  "Pokrovsk, Pokrovsk urban hromada, Pokrovskii Raion, Donetsk Oblast, 85301-85307, Ukraine"
+ ],
+ "Myrnohrad": [
+  48.30791,
+  37.2591,
+  "town",
+  "Myrnohrad, Myrnohrad urban hromada, Pokrovskii Raion, Donetsk Oblast, 85320-85329, Ukraine"
+ ],
+ "Kostiantynivka": [
+  48.5349,
+  37.69238,
+  "town",
+  "Kostiantynivka, Kostiantynivka urban hromada, Kramatorsk Raion, Donetsk Oblast, 85100-85129, Ukraine"
+ ],
+ "Huliaipole": [
+  47.66554,
+  36.26568,
+  "town",
+  "Huliaipole, Huliaipilska urban hromada, Polohy Raion, Zaporizhia Oblast, 70200-70205, Ukraine"
+ ],
+ "Orikhiv": [
+  47.57544,
+  35.78555,
+  "town",
+  "Orikhiv, Orikhivska urban hromada, Polohy Raion, Zaporizhia Oblast, 70500-70504, Ukraine"
+ ],
+ "Sloviansk": [
+  48.85227,
+  37.60582,
+  "city",
+  "Sloviansk, Sloviansk urban hromada, Kramatorsk Raion, Donetsk Oblast, 84100-84129, Ukraine"
+ ],
+ "Kramatorsk": [
+  48.73894,
+  37.58438,
+  "city",
+  "Kramatorsk, Kramatorsk urban hromada, Kramatorsk Raion, Donetsk Oblast, 84300-84390, Ukraine"
+ ],
+ "Zaporizhzhia": [
+  47.85079,
+  35.11829,
+  "city",
+  "Zaporizhzhia, Zaporizhzhia Urban Hromada, Zaporizhia Raion, Zaporizhia Oblast, 69000-69499, Ukraine"
+ ]
+}
