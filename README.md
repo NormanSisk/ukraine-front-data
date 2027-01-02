@@ -29,7 +29,7 @@ credit ArmyInform with a direct link.
 ## The job
 
 `.github/workflows/update.yml` runs `update.py` twice a day. It saves nothing, and the run fails, when a daily file cannot be read,
-a shape has an unknown name or color, the Russian-held area moves more than 500 km² in a day, or there has been no new backup for
+a shape has an unknown name or color, the Russian-held area moves more than 200 km² in a day, or there has been no new backup for
 more than three days. After reading the failed run, **Run workflow** with "accept" ticked saves the result anyway.
 
 The file format is described at the top of `build_history.py`.
