@@ -27,7 +27,7 @@ OWL_REPO = 'https://github.com/owlmaps/UAControlMapBackups.git'
 SITE_COPY = 'https://www.aeroplanimetry.com/ukraine-front.json'
 OUT = os.path.join(HERE, 'ukraine-front.json')
 MESSAGE = os.path.join(HERE, 'message.txt')
-JUMP_KM2 = 500                 # a one-day change in Russian-held area larger than this needs a person
+JUMP_KM2 = 200                 # a one-day change in Russian-held area larger than this needs a person
 STALE_DAYS = 3                 # no new backup for longer than this is reported as a failure
 
 
